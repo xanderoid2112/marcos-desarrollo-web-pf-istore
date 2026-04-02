@@ -516,3 +516,5 @@ La aplicación sigue un patrón **MVC (Model-View-Controller)** con:
 
 ## 📅 Última Actualización
 8 de diciembre de 2025
+#   M e j o r a   a g r e g a d a  
+ 
